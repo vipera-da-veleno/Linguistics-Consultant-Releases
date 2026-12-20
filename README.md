@@ -1,2 +1,32 @@
-# Linguistics-Consultant-Releases
-Official download-only repository for Linguistics Consultant
+# Linguistics Consultant
+
+Public download page for Linguistics Consultant 0.9.7-alpha.
+
+A desktop linguistics application for morphological, phonological and syntactic analysis, including language research and Biblical Hebrew and Greek analysis.
+
+## Download
+
+No GitHub account is required. Select the installer for your system.
+
+| Operating system | Installer |
+|---|---|
+| macOS — Apple Silicon (M-series) | [DMG](https://github.com/vipera-da-veleno/Linguistics-Consultant-Releases/releases/download/v0.9.7-alpha/Linguistics-Consultant-0.9.7-macOS-Apple-Silicon.dmg) |
+| macOS — Intel | [DMG](https://github.com/vipera-da-veleno/Linguistics-Consultant-Releases/releases/download/v0.9.7-alpha/Linguistics-Consultant-0.9.7-macOS-Intel.dmg) |
+| Windows — x64 | [EXE](https://github.com/vipera-da-veleno/Linguistics-Consultant-Releases/releases/download/v0.9.7-alpha/Linguistics-Consultant-0.9.7-Windows-x64.exe) · [MSI](https://github.com/vipera-da-veleno/Linguistics-Consultant-Releases/releases/download/v0.9.7-alpha/Linguistics-Consultant-0.9.7-Windows-x64.msi) (alternative) |
+| Linux — x64 | [AppImage](https://github.com/vipera-da-veleno/Linguistics-Consultant-Releases/releases/download/v0.9.7-alpha/Linguistics-Consultant-0.9.7-Linux-x64.AppImage) · [DEB](https://github.com/vipera-da-veleno/Linguistics-Consultant-Releases/releases/download/v0.9.7-alpha/Linguistics-Consultant-0.9.7-Linux-x64.deb) (Debian/Ubuntu) |
+
+[Release and notes](https://github.com/vipera-da-veleno/Linguistics-Consultant-Releases/releases/tag/v0.9.7-alpha) · [SHA-256 checksums](https://github.com/vipera-da-veleno/Linguistics-Consultant-Releases/releases/download/v0.9.7-alpha/SHA256SUMS.txt)
+
+Linguistics Consultant 0.9.7-alpha — public installer downloads.
+
+Choose the installer for your operating system and processor. A GitHub account is not required for public release downloads.
+All four architecture/platform targets passed automated installer and native startup checks. Manual installation on end-user systems, production code signing, and macOS notarization have not been verified. This is an alpha prerelease.
+Development/test research data and build tooling are excluded. Optional IPA speech may require a separate eSpeak/eSpeak NG installation.
+The development repository and original source code are not published here. SHA256SUMS.txt lists the installer checksums.
+
+
+## 한국어 안내
+
+GitHub 계정 없이 다운로드하실 수 있습니다. 사용 중인 운영체제와 프로세서에 맞는 설치 파일을 선택하세요. Windows는 EXE와 MSI 중 하나, Linux는 AppImage와 DEB 중 하나를 선택하면 됩니다. 이 버전은 자동화 검사를 통과한 알파 사전 배포 버전으로, 실제 사용자 기기에서의 수동 설치 및 코드 서명·공증은 검증되지 않았습니다.
+
+이 저장소는 설치 파일 및 다운로드 안내 전용입니다. 원본 개발 소스 코드는 공개하지 않습니다. GitHub가 자동으로 제공하는 Source code ZIP/TAR는 앱 소스가 아니라 이 공개 저장소의 README 사본입니다.
